@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Adrisoft — Políticas de privacidad y avisos legales</title>
+  <meta name="description" content="Portal oficial de políticas de privacidad, avisos legales y app-ads.txt de las aplicaciones de Adrisoft." />
+  <style>
+    :root {
+      --bg: #F6F4EF;
+      --surface: #FFFFFF;
+      --text: #171C2E;
+      --muted: #4E5570;
+      --accent: #3D348B;
+      --border: #C9C6D8;
+      --chip-bg: #ECEAF9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #10182E;
+        --surface: #1A2340;
+        --text: #F2F0E9;
+        --muted: #B8BED6;
+        --accent: #A79CFF;
+        --border: #3A4670;
+        --chip-bg: #282552;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 32px 16px 56px;
+    }
+    main { max-width: 760px; margin: 0 auto; }
+    header { margin-bottom: 24px; }
+    h1 { margin: 0 0 6px; font-size: 1.9rem; letter-spacing: -0.02em; }
+    p.lead { margin: 0; color: var(--muted); }
+    .grid { display: grid; gap: 16px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+    }
+    .card h2 { margin: 0 0 6px; font-size: 1.2rem; }
+    .card p { margin: 0 0 14px; color: var(--muted); font-size: 0.95rem; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--chip-bg);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+    .btn:hover { opacity: 0.85; }
+    footer {
+      margin-top: 32px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Adrisoft</h1>
+      <p class="lead">Políticas de privacidad, avisos legales y recursos de verificación de nuestras aplicaciones.</p>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Nocturno: sueño por turnos</h2>
+        <p>Planificación del sueño y hábitos de descanso para personas con turnos rotativos (<code>com.adrisoft.nocturno</code>).</p>
+        <div class="links">
+          <a class="btn" href="/nocturno/privacy">Política de privacidad</a>
+          <a class="btn" href="/nocturno/terms">Aviso legal y términos</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      Contacto: <a href="mailto:adriangp90@gmail.com">adriangp90@gmail.com</a> · <a href="/app-ads.txt">app-ads.txt</a>
+    </footer>
+  </main>
+</body>
+</html>
