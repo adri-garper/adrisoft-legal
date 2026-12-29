@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — Guasap | Adrisoft</title>
+  <meta name="description" content="Política de privacidad de Guasap: Intercom Familiar (com.adrisoft.guasap), aplicación accesible de Adrisoft." />
+  <style>
+    :root { --bg:#0b1220; --card:#111a2e; --text:#f1f5f9; --muted:#94a3b8; --accent:#38bdf8; --border:rgba(255,255,255,.1); }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; padding:24px 16px 64px; }
+    main { max-width:820px; margin:0 auto; background:var(--card); border:1px solid var(--border); border-radius:18px; padding:28px; }
+    h1,h2 { color:#fff; }
+    h1 { margin-top:0; font-size:1.7rem; }
+    h2 { margin-top:1.8rem; font-size:1.2rem; color:var(--accent); }
+    p,li { color:#dbe4f0; }
+    a { color:var(--accent); }
+    .meta { color:var(--muted); font-size:.92rem; margin-bottom:20px; }
+    .notice { background:rgba(3,105,161,.2); border:1px solid rgba(56,189,248,.35); padding:14px 16px; border-radius:12px; margin:16px 0; }
+    table { width:100%; border-collapse:collapse; margin:14px 0; font-size:.94rem; }
+    th,td { border:1px solid var(--border); padding:10px; text-align:left; vertical-align:top; }
+    th { background:rgba(255,255,255,.04); color:#fff; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Política de Privacidad — Guasap</h1>
+  <div class="meta">
+    <strong>Última actualización:</strong> 29 de diciembre de 2026 ·
+    <strong>Aplicación:</strong> <code>com.adrisoft.guasap</code> ·
+    <strong>Responsable:</strong> Adrisoft ·
+    <strong>Contacto RGPD:</strong> <a href="mailto:adrisoft.apps@gmail.com">adrisoft.apps@gmail.com</a>
+  </div>
+
+  <div class="notice">
+    <strong>Aviso de independencia:</strong> Guasap es una aplicación independiente de intercomunicación familiar accesible. No está afiliada, asociada ni respaldada por WhatsApp LLC ni Meta Platforms, Inc. No es un producto sanitario ni sustituye al servicio de emergencias 112.
+  </div>
+
+  <h2>1. Principio de privacidad y almacenamiento local</h2>
+  <ul>
+    <li><strong>Almacenamiento local primero:</strong> mensajes, notas de voz, fotos, vídeos, ajustes y PIN de cuidador se almacenan localmente en el almacenamiento privado de tu dispositivo Android.</li>
+    <li><strong>Cifrado seguro:</strong> el PIN del cuidador y las credenciales de sesión se cifran mediante <strong>Jetpack DataStore + Google Tink (Android Keystore)</strong>.</li>
+    <li><strong>Sin rastreadores ni publicidad:</strong> la app no contiene anuncios, SDKs de seguimiento ni venta de datos a terceros.</li>
+    <li><strong>Asistente 100 % local por defecto:</strong> el asistente de voz funciona sin conexión a internet y no envía grabaciones a servicios de IA externos. Cualquier futura función opcional de IA externa requerirá activación y consentimiento explícitos.</li>
+  </ul>
+
+  <h2>2. Datos tratados y finalidad</h2>
+  <table>
+    <thead>
+      <tr><th>Dato</th><th>Ubicación</th><th>Finalidad</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Mensajes, notas de voz, fotos y vídeos</td>
+        <td>Local (Room SQLite y almacenamiento privado). Si vinculas una cuenta <strong>Matrix</strong>, se transmiten cifrados por HTTPS al servidor Matrix que tú elijas (p. ej. <code>matrix.org</code> o servidor propio).</td>
+        <td>Comunicación accesible entre el usuario y su familia.</td>
+      </tr>
+      <tr>
+        <td>Ajustes, PIN y credenciales</td>
+        <td>Solo en local (DataStore + Google Tink / Android Keystore).</td>
+        <td>Proteger la configuración frente a toques accidentales.</td>
+      </tr>
+      <tr>
+        <td>Panel de configuración QR en Wi-Fi</td>
+        <td>Red local Wi-Fi doméstica (servidor temporal sin salida a internet).</td>
+        <td>Permitir al cuidador configurar la app desde otro móvil.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>Adrisoft no opera servidores propios que recopilen tus mensajes ni tiene acceso a tus conversaciones, fotos, vídeos o notas de voz.</p>
+
+  <h2>3. Permisos solicitados</h2>
+  <ul>
+    <li><strong>Cámara y Micrófono:</strong> únicamente para grabar notas de voz, hacer fotos/vídeos y usar el asistente local cuando el usuario pulsa el botón correspondiente.</li>
+    <li><strong>Notificaciones y servicio en primer plano (<code>remoteMessaging</code>):</strong> garantizar la recepción fiable de mensajes familiares.</li>
+    <li><strong>Red y Wi-Fi:</strong> sincronización por HTTPS con el servidor Matrix elegido y configurador QR en red local.</li>
+    <li><strong>Llamadas:</strong> se usa únicamente el marcador del sistema (<code>ACTION_DIAL</code>) sin solicitar permisos sensibles de telefonía.</li>
+  </ul>
+
+  <h2>4. Eliminación de datos y derechos RGPD (UE)</h2>
+  <p>Puedes eliminar inmediatamente todos los datos almacenados por la app pulsando <strong>«Borrar todos mis datos»</strong> dentro del panel de configuración (5 toques rápidos en el mismo punto). Consulta instrucciones detalladas en nuestra página de <a href="/guasap/data-deletion">Eliminación de datos</a>.</p>
+  <p>Conforme al RGPD (UE 2016/679), puedes ejercer tus derechos de acceso, rectificación, supresión, limitación, portabilidad y oposición escribiendo a <a href="mailto:adrisoft.apps@gmail.com">adrisoft.apps@gmail.com</a>, o reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>).</p>
+
+  <p class="meta" style="margin-top:24px;"><a href="/guasap/terms">Aviso legal y términos</a> · <a href="/guasap/data-deletion">Eliminación de datos</a> · <a href="/">Portal legal de Adrisoft</a></p>
+</main>
+</body>
+</html>
