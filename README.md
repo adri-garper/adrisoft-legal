@@ -6,6 +6,8 @@ Portal estático en Vercel para alojar las políticas de privacidad, avisos lega
 
 - `/` → Índice de apps de Adrisoft
 - `/app-ads.txt` → Verificación de Google AdMob para todas las apps de la cuenta (`pub-9144935432934856`)
+- `/dividy/privacy` → Política de privacidad de **Dividy**
+- `/dividy/terms` → Aviso legal y términos de **Dividy**
 - `/nocturno/privacy` → Política de privacidad de **Nocturno**
 - `/nocturno/terms` → Aviso legal y términos de **Nocturno**
 
